@@ -1,0 +1,1 @@
+Foil-wrapping the brick creates a sealed, pressured environment that forces the heat into the sandwich, steaming and compressing the ingredients together for a uniformly melted, structurally cohesive result.

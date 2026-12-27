@@ -1,0 +1,1 @@
+Buttering the bread ensures even, direct contact with the pan, preventing the butter from burning or dripping away while delivering a consistently golden, crispy exterior.

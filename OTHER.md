@@ -1,0 +1,1 @@
+In one sentence: The main risk of failure is a burnt exterior with a cold, unmelted interior due to uneven heat distribution when grilling at too high a temperature.

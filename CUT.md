@@ -1,0 +1,1 @@
+150 characters is enough for a recipe because the core cooking instructions can be concisely expressed in brief, imperative phrases—like "Chop vegetables, sauté, simmer 10 min"—that capture the essential steps without unnecessary wordiness.
